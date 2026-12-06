@@ -1,0 +1,36 @@
+/data2/conda/envs/paddlescience/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+W1206 07:18:57.766521 13610 gpu_resources.cc:116] Please NOTE: device: 0, GPU Compute Capability: 8.0, Driver API Version: 12.0, Runtime API Version: 11.8
+W1206 07:19:07.017086 13610 gpu_resources.cc:245] WARNING: device: 0. The installed Paddle is compiled with CUDNN 8.9, but CUDNN version in your machine is 8.9, which may cause serious incompatible bug. Please recompile or reinstall Paddle with compatible CUDNN version.
+REPLAY eager 50 0.2369583398103714
+REPLAY eager 100 0.21565230190753937
+REPLAY eager 150 0.2114596664905548
+REPLAY eager 200 0.2013614922761917
+REPLAY eager 250 0.20169837772846222
+REPLAY eager 300 0.19519317150115967
+REPLAY eager 350 0.19602547585964203
+REPLAY eager 400 0.191423699259758
+REPLAY eager 450 0.1941772997379303
+REPLAY eager 500 0.19094491004943848
+/data2/conda/envs/paddlescience/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[2026-12-06 07:24:41,531] [    INFO] dist.py:1044 - running build
+[2026-12-06 07:24:41,531] [    INFO] dist.py:1044 - running build_ext
+2026-12-06 07:24:41,688 - INFO - using custom operator only
+[2026-12-06 07:24:41,688] [    INFO] extension_utils.py:1604 - using custom operator only
+W1206 07:24:42.128618 13610 eager_utils.cc:3584] Paddle static graph(PIR) not support input out tensor for now!!!!!
+I1206 07:24:42.225062 13610 add_cinn_pass.cc:334] Compiling subgraph with CINN backend ...
+I1206 07:24:44.160939 13610 pir_interpreter.cc:1606] New Executor is Running ...
+I1206 07:24:44.162133 13610 pir_interpreter.cc:1630] pir interpreter is running by multi-thread mode ...
+Compiling user custom op, it will cost a few seconds.....
+REPLAY optimized 50 0.23696324229240417
+REPLAY optimized 100 0.21564845740795135
+REPLAY optimized 150 0.21146318316459656
+REPLAY optimized 200 0.20135559141635895
+REPLAY optimized 250 0.20163637399673462
+REPLAY optimized 300 0.1953028440475464
+REPLAY optimized 350 0.19604535400867462
+REPLAY optimized 400 0.19142745435237885
+REPLAY optimized 450 0.1941772848367691
+REPLAY optimized 500 0.19095635414123535
+DONE replay [{"variant": "eager", "mean_loss_last_100": 0.19619956955313683}, {"variant": "optimized", "mean_loss_last_100": 0.19620334282517432}]

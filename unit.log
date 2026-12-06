@@ -1,0 +1,12 @@
+..........................                                               [100%]
+=============================== warnings summary ===============================
+../../../data2/conda/envs/paddlescience/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:712
+  /data2/conda/envs/paddlescience/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+    warnings.warn(warning_message)
+
+test/arch/test_ucast_cuda_updates.py::test_updates_and_resume[False]
+  /data2/conda/envs/paddlescience/lib/python3.10/site-packages/paddle/tensor/creation.py:1152: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach(), rather than paddle.to_tensor(sourceTensor).
+    return tensor(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+26 passed, 2 warnings in 78.38s (0:01:18)

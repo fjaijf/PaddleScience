@@ -1,0 +1,22 @@
+{
+  "base_commit": "12c34bd8f45afb09efab19add40f3b5342dfc862",
+  "source_commit": "966ab64e5eed51318e10cf0f50ce32a1b431ab07",
+  "files": {
+    "docs/en/examples/ucast.md": "b5e9fdf0833a1cb54a4810c45ed133dfab3c5da1769187ef30cdf3bcae903ae1",
+    "docs/zh/examples/ucast.md": "882d2c5f6f4f91dad7f96656b66c5043a8c66cc8b96393dea40583703d24d531",
+    "examples/ucast/benchmark_performance.py": "cf593ba550075421068c4d8621dfdb91f3ce63b340ca5543143b112ed4acd2f0",
+    "examples/ucast/conf/ucast.yaml": "ec86a2e4c906abc579ecf0b713cb3747d50c2ab7c1870e3917a7c0939e71c086",
+    "examples/ucast/ucast.py": "6b763e301300ffbb7b633bc10670286baf879c14492971fea7bec3bcd9c7c080",
+    "examples/ucast/ucast_config.py": "417188dfe6529d617b82a113cdfef5aefa6cc6f654b9775bd556b4a7ce4e7124",
+    "examples/ucast/ucast_cuda.py": "f8c227861ace36e72f31b50c2f4398674fa303e8c6dc929d75bc175a2fdec3af",
+    "examples/ucast/ucast_optimization.py": "4b63e7515a5e26d5cc65191b0b546328d76ab2963b0613a78f12c17b21f6cdc5",
+    "examples/ucast/ucast_padding.cu": "fcd1c8b512407ccebd741da23e9d4d9596708fa527c02af45e6062ab55fe16ee",
+    "examples/ucast/ucast_training.py": "afb473c2f7f5276f19a79f499f507ce5cbb9e2413db41eaea8a447dbc0516935",
+    "examples/ucast/ucast_updates.cu": "5e196671ec0bfdcd033c18af8d69b9ad89ee1339ea8113a6ea59b6a9784df68e",
+    "ppsci/arch/ucast.py": "12d12736905ab74f23c02fb5b9c1bd8e1b0a0a29123bd66d57673ef333326487",
+    "test/arch/test_ucast_cuda_solver.py": "c4c89539978abc192e4ec1955d2016f6c67e4e762f8021e4edfff78469542832",
+    "test/arch/test_ucast_cuda_updates.py": "45ce5e0fd628dc49bdd4496b496b5faae51c40a9cf2205382ac618cd28581e0d",
+    "test/arch/test_ucast_fused_padding.py": "3f113004a6ce6ea120114a8384960053dd92c6830c21f5b7c4146c2f50062c80",
+    "test/arch/test_ucast_muon_cinn.py": "21d293c8446fe2db6c7c1e2bb57881ec5b0ef7795dfa69dfd9a6808a726503f2"
+  }
+}

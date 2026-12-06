@@ -1,0 +1,22 @@
+{
+  "stages": [
+    {
+      "stage": "unit-tests",
+      "failed": 0
+    },
+    {
+      "stage": "train",
+      "returncode": 0
+    },
+    {
+      "stage": "infer",
+      "returncode": 0
+    },
+    {
+      "stage": "replay",
+      "returncode": 0
+    }
+  ],
+  "current": null,
+  "complete": true
+}

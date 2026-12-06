@@ -1,0 +1,31 @@
+{
+  "pages": [
+    {
+      "path": "docs/en/examples/ucast.md",
+      "passed": true
+    },
+    {
+      "path": "docs/zh/examples/ucast.md",
+      "passed": true
+    }
+  ],
+  "hydra": [
+    {
+      "overrides": [
+        "mode=train",
+        "TRAIN.optimizer.muon_use_cinn=true",
+        "TRAIN.optimizer.use_fused_update=true",
+        "TRAIN.ema.use_fused_update=true"
+      ],
+      "passed": true
+    },
+    {
+      "overrides": [
+        "mode=infer",
+        "INFER.use_amp=true",
+        "INFER.use_fused_padding=true"
+      ],
+      "passed": true
+    }
+  ]
+}

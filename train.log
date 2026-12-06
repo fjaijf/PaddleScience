@@ -1,0 +1,22 @@
+/data2/conda/envs/paddlescience/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+W1206 07:13:43.809335 11653 gpu_resources.cc:116] Please NOTE: device: 0, GPU Compute Capability: 8.0, Driver API Version: 12.0, Runtime API Version: 11.8
+W1206 07:13:53.708781 11653 gpu_resources.cc:245] WARNING: device: 0. The installed Paddle is compiled with CUDNN 8.9, but CUDNN version in your machine is 8.9, which may cause serious incompatible bug. Please recompile or reinstall Paddle with compatible CUDNN version.
+ROUND eager 618.0959714000153
+W1206 07:14:29.792797 11653 eager_utils.cc:3584] Paddle static graph(PIR) not support input out tensor for now!!!!!
+I1206 07:14:29.887970 11653 add_cinn_pass.cc:334] Compiling subgraph with CINN backend ...
+I1206 07:14:31.820042 11653 pir_interpreter.cc:1606] New Executor is Running ...
+I1206 07:14:31.821324 11653 pir_interpreter.cc:1630] pir interpreter is running by multi-thread mode ...
+ROUND cinn 598.5924004499907
+/data2/conda/envs/paddlescience/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[2026-12-06 07:15:55,426] [    INFO] dist.py:1044 - running build
+[2026-12-06 07:15:55,427] [    INFO] dist.py:1044 - running build_ext
+2026-12-06 07:15:55,603 - INFO - using custom operator only
+[2026-12-06 07:15:55,603] [    INFO] extension_utils.py:1604 - using custom operator only
+Compiling user custom op, it will cost a few seconds.....
+ROUND optimized 569.7276560500086
+ROUND optimized 571.1097055000323
+ROUND cinn 608.286323225002
+ROUND eager 634.6410993750169
+DONE train {"eager": {"mean_ms": 626.3685353875161, "samples_per_second": 1.5965042040008106}, "cinn": {"mean_ms": 603.4393618374963, "samples_per_second": 1.6571673365074513, "throughput_improvement_percent": 3.7997477460203433}, "optimized": {"mean_ms": 570.4186807750204, "samples_per_second": 1.7530982657182843, "throughput_improvement_percent": 9.808559308835619}}

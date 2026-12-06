@@ -1,0 +1,141 @@
+mode: train
+output_dir: ./outputs_ucast
+log_freq: 20
+seed: 77
+use_vdl: false
+use_tbd: false
+wandb_config: {}
+use_wandb: false
+device: gpu
+use_amp: true
+amp_level: O1
+to_static: false
+prim: false
+log_level: info
+trace: false
+TRAIN:
+  epochs: 100
+  iters_per_epoch: 20
+  update_freq: 6
+  save_freq: 1
+  eval_during_train: true
+  start_eval_epoch: 1
+  eval_freq: 1
+  checkpoint_path: null
+  pretrained_model_path: null
+  ema:
+    use_ema: true
+    decay: 0.9999
+    avg_freq: 1
+    use_fused_update: true
+  swa:
+    use_swa: false
+    avg_freq: 1
+    avg_range: null
+  stage: deterministic
+  batch_size: 8
+  eval_batch_size: 12
+  eval_forward_batch_size: null
+  num_workers: 0
+  loss: wmae
+  train_time_slices:
+  - - '1979-01-01T00:00:00'
+    - '2019-12-31T23:00:00'
+  - - '1979-01-01T06:00:00'
+    - '2019-12-31T23:00:00'
+  val_time_slice:
+  - '2020-01-01T00:00:00'
+  - '2020-12-31T23:59:59'
+  possible_initial_hours_eval:
+  - 0
+  - 12
+  max_train_samples: null
+  max_val_samples: 36
+  prediction_horizon: 4
+  amp_init_loss_scaling: 65536.0
+  grad_clip: 1.0
+  stop_after_epoch: null
+  optimizer:
+    learning_rate: 0.0003
+    weight_decay: 0.1
+    beta1: 0.9
+    beta2: 0.95
+    epsilon: 1.0e-08
+    use_muon: true
+    muon_learning_rate: 0.003
+    muon_weight_decay: 0.03
+    muon_momentum: 0.95
+    muon_ns_steps: 5
+    muon_ns_dtype: bfloat16
+    muon_use_cinn: true
+    use_fused_update: true
+  scheduler:
+    warmup_steps: 1500
+    warmup_start_lr: 1.0e-08
+    eta_min: 1.0e-08
+  max_steps: null
+  max_batches_per_epoch: null
+  save_freq_steps: 0
+  output_dir: null
+  accumulate_grad_batches: null
+  resume_path: null
+EVAL:
+  pretrained_model_path: null
+  eval_with_no_grad: false
+  compute_metric_by_batch: false
+  batch_size: 256
+INFER:
+  pretrained_model_path: ./checkpoints/ucast
+  pretrained_model_paths: null
+  ensemble_chunk_size: null
+  score_output_path: null
+  prediction_horizon: 30
+  ensemble_size: 5
+  ic_start_dates:
+  - '2020-01-01'
+  use_amp: true
+  use_fused_padding: false
+  score: true
+  output_path: null
+MODEL:
+  input_keys:
+  - input
+  - dynamical_condition
+  - static_condition
+  output_keys:
+  - output
+  in_channels: 172
+  out_channels: 83
+  model_channels: 320
+  channel_mult:
+  - 1
+  - 2
+  - 3
+  - 4
+  num_blocks: 4
+  attn_levels:
+  - 2
+  - 3
+  channels_per_head: 64
+  dropout: 0.1
+  image_resolution: 240
+  training_ensemble_size: 1
+  eval_ensemble_size: 1
+  use_recompute: false
+DATA:
+  data_dir: gs://weatherbench2/datasets/era5
+  dataset: 1959-2023_01_10-6h-240x121_equiangular_with_poles_conservative.zarr
+  cache_dir: null
+  stats_dir: ../../../u-cast/data/stats
+  window: 2
+  horizon: 1
+  hourly_resolution: 12
+  static_fields:
+  - land_sea_mask
+  - geopotential_at_surface
+  train_slices: null
+  val_slices: null
+  val_initial_hours: null
+
+/data2/conda/envs/paddlescience/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)

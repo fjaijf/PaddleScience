@@ -1,0 +1,40 @@
+/data2/conda/envs/paddlescience/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+W1206 07:34:16.153059 17856 gpu_resources.cc:116] Please NOTE: device: 0, GPU Compute Capability: 8.0, Driver API Version: 12.0, Runtime API Version: 11.8
+eager update
+optimized update
+Compiling user custom op, it will cost a few seconds.....
+/data2/conda/envs/paddlescience/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[2026-12-06 07:34:58,616] [    INFO] dist.py:1044 - running build
+[2026-12-06 07:34:58,616] [    INFO] dist.py:1044 - running build_ext
+2026-12-06 07:34:58,802 - INFO - using custom operator only
+[2026-12-06 07:34:58,802] [    INFO] extension_utils.py:1604 - using custom operator only
+W1206 07:35:00.778896 17856 eager_utils.cc:3584] Paddle static graph(PIR) not support input out tensor for now!!!!!
+I1206 07:35:00.927605 17856 add_cinn_pass.cc:334] Compiling subgraph with CINN backend ...
+I1206 07:35:02.909231 17856 pir_interpreter.cc:1606] New Executor is Running ...
+I1206 07:35:02.910604 17856 pir_interpreter.cc:1630] pir interpreter is running by multi-thread mode ...
+{
+  "model_source": "/root/baidu_98_ucast/PaddleScience-ucast-performance-20261206/ppsci/__init__.py",
+  "scope": "One update from released weights using identical synthetic FP32 gradients, gradient clip 1, Muon NS BF16; not a backward or training-trajectory comparison",
+  "gradient_seed": 314159,
+  "parameters": {
+    "tensors": 518,
+    "unequal": 0,
+    "max_abs": 0.0,
+    "relative_l2": 0.0
+  },
+  "ema": {
+    "tensors": 518,
+    "unequal": 0,
+    "max_abs": 0.0,
+    "relative_l2": 0.0
+  },
+  "optimizer_state": {
+    "tensors": 886,
+    "unequal": 0,
+    "max_abs": 0.0,
+    "relative_l2": 0.0
+  },
+  "step_count": 1
+}

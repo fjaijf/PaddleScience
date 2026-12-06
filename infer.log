@@ -1,0 +1,12 @@
+/data2/conda/envs/paddlescience/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+W1206 07:18:09.517307 13361 gpu_resources.cc:116] Please NOTE: device: 0, GPU Compute Capability: 8.0, Driver API Version: 12.0, Runtime API Version: 11.8
+W1206 07:18:18.227556 13361 gpu_resources.cc:245] WARNING: device: 0. The installed Paddle is compiled with CUDNN 8.9, but CUDNN version in your machine is 8.9, which may cause serious incompatible bug. Please recompile or reinstall Paddle with compatible CUDNN version.
+/data2/conda/envs/paddlescience/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[2026-12-06 07:18:20,574] [    INFO] dist.py:1044 - running build
+[2026-12-06 07:18:20,574] [    INFO] dist.py:1044 - running build_ext
+2026-12-06 07:18:20,719 - INFO - using custom operator only
+[2026-12-06 07:18:20,719] [    INFO] extension_utils.py:1604 - using custom operator only
+Compiling user custom op, it will cost a few seconds.....
+DONE infer {"eager": 73.9978423900152, "optimized": 65.60192400498408, "latency_reduction_percent": 11.346166474394392}

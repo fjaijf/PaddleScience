@@ -1,0 +1,192 @@
+{
+  "environment": {
+    "base_commit": "12c34bd8f45afb09efab19add40f3b5342dfc862",
+    "gpu": "NVIDIA A100-SXM4-40GB, 40960 MiB, 525.60.11",
+    "date": "2026-12-06",
+    "scope": "Official PR integration: Muon NS CINN + CUDA EMA/Muon finish + inference-only padding; no training padding",
+    "python": "3.10.22",
+    "paddle": "3.3.1",
+    "cuda_home": "/usr/local/cuda-11.8",
+    "NVIDIA_TF32_OVERRIDE": "0",
+    "model_source": "/root/baidu_98_ucast/PaddleScience-ucast-performance-20261206/ppsci/__init__.py",
+    "numpy": "1.26.4",
+    "nvidia-cudnn-cu11": "8.9.6.50",
+    "black": "22.3.0",
+    "isort": "5.11.5",
+    "ruff": "0.0.272",
+    "loaded_cudnn_libraries": [
+      "/data2/conda/envs/paddlescience/lib/python3.10/site-packages/nvidia/cudnn/lib/libcudnn.so.8",
+      "/data2/conda/envs/paddlescience/lib/python3.10/site-packages/nvidia/cudnn/lib/libcudnn_cnn_infer.so.8",
+      "/data2/conda/envs/paddlescience/lib/python3.10/site-packages/nvidia/cudnn/lib/libcudnn_cnn_train.so.8",
+      "/data2/conda/envs/paddlescience/lib/python3.10/site-packages/nvidia/cudnn/lib/libcudnn_ops_infer.so.8",
+      "/data2/conda/envs/paddlescience/lib/python3.10/site-packages/nvidia/cudnn/lib/libcudnn_ops_train.so.8"
+    ],
+    "cudnn_runtime_version": 8906
+  },
+  "train": {
+    "eager": {
+      "mean_ms": 626.3685353875161,
+      "samples_per_second": 1.5965042040008106
+    },
+    "cinn": {
+      "mean_ms": 603.4393618374963,
+      "samples_per_second": 1.6571673365074513,
+      "throughput_improvement_percent": 3.7997477460203433
+    },
+    "optimized": {
+      "mean_ms": 570.4186807750204,
+      "samples_per_second": 1.7530982657182843,
+      "throughput_improvement_percent": 9.808559308835619
+    }
+  },
+  "infer": {
+    "eager": 73.9978423900152,
+    "optimized": 65.60192400498408,
+    "latency_reduction_percent": 11.346166474394392
+  },
+  "inference_precision": [
+    {
+      "window": 0,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 1,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 2,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 3,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 4,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 5,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 6,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 7,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 8,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 9,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 10,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 11,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 12,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 13,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 14,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 15,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 16,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 17,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 18,
+      "unequal": 0,
+      "max_abs": 0.0
+    },
+    {
+      "window": 19,
+      "unequal": 0,
+      "max_abs": 0.0
+    }
+  ],
+  "mc_precision": [
+    {
+      "seed": 77,
+      "unequal": [
+        0,
+        0
+      ],
+      "dropout_active": true
+    },
+    {
+      "seed": 123,
+      "unequal": [
+        0,
+        0
+      ],
+      "dropout_active": true
+    },
+    {
+      "seed": 987,
+      "unequal": [
+        0,
+        0
+      ],
+      "dropout_active": true
+    }
+  ],
+  "replay": {
+    "steps": 500,
+    "stable_steps": "401-500",
+    "eager_mean_loss": 0.19619956955313683,
+    "optimized_mean_loss": 0.19620334282517432,
+    "mean_loss_abs_difference": 3.77327203748834e-06,
+    "mean_loss_relative_difference": 1.9231805890717934e-05,
+    "max_step_loss_abs_difference": 0.00032432377338409424,
+    "ema_output_relative_l2": 0.007136114783709115
+  },
+  "scope": [
+    "This PR excludes experimental training padding.",
+    "Training O1 FP16; Muon NS BF16; inference O2 FP16.",
+    "Training input stop_gradient=True, GPU resident; excludes compilation/data I/O/logging/scheduling.",
+    "500 updates repeat 20 windows; not held-out forecast skill or long-term convergence.",
+    "EMA output comparison is FP32 evaluation on window 0 with MC dropout disabled."
+  ]
+}
