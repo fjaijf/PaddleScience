@@ -1,0 +1,16 @@
+{
+  "base_commit": "12c34bd8f45afb09efab19add40f3b5342dfc862",
+  "source_commit": "e30e5f55770475b82932c38b6271d42e95c5742c",
+  "previous_source_commit": "966ab64e5eed51318e10cf0f50ce32a1b431ab07",
+  "files": {
+    "examples/ucast/conf/ucast.yaml": "ec86a2e4c906abc579ecf0b713cb3747d50c2ab7c1870e3917a7c0939e71c086",
+    "examples/ucast/ucast.py": "6b763e301300ffbb7b633bc10670286baf879c14492971fea7bec3bcd9c7c080",
+    "examples/ucast/ucast_config.py": "417188dfe6529d617b82a113cdfef5aefa6cc6f654b9775bd556b4a7ce4e7124",
+    "examples/ucast/ucast_cuda.py": "e2f9698809f2fcedf748b7a0696a076ee98bfdb8e9dc09549fc64cb8de10f4a6",
+    "examples/ucast/ucast_kernels.cu": "49affb6f638942ed82e5404546c7a5140ec4d09833ab8a8e5a8a000290509240",
+    "examples/ucast/ucast_optimization.py": "4b63e7515a5e26d5cc65191b0b546328d76ab2963b0613a78f12c17b21f6cdc5",
+    "examples/ucast/ucast_training.py": "afb473c2f7f5276f19a79f499f507ce5cbb9e2413db41eaea8a447dbc0516935",
+    "ppsci/arch/ucast.py": "12d12736905ab74f23c02fb5b9c1bd8e1b0a0a29123bd66d57673ef333326487"
+  },
+  "kernel_bodies_unchanged_apart_from_whitespace": true
+}
